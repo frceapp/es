@@ -1,0 +1,321 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../views/**/*.blade.php';
+
+@font-face {
+    font-family: 'Public Sans';
+    font-style: normal;
+    font-weight: 400 700;
+    font-display: swap;
+    src: url('/fonts/public-sans-latin-ext.woff2') format('woff2');
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+    font-family: 'Public Sans';
+    font-style: normal;
+    font-weight: 400 700;
+    font-display: swap;
+    src: url('/fonts/public-sans-latin.woff2') format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+    font-family: 'JetBrains Mono';
+    font-style: normal;
+    font-weight: 400 700;
+    font-display: swap;
+    src: url('/fonts/jetbrains-mono-latin-ext.woff2') format('woff2');
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+    font-family: 'JetBrains Mono';
+    font-style: normal;
+    font-weight: 400 700;
+    font-display: swap;
+    src: url('/fonts/jetbrains-mono-latin.woff2') format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@theme {
+    --font-sans: 'Public Sans', ui-sans-serif, system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+:root {
+    --surface-canvas: #FAF8F3;
+    --surface-card: #FFFFFF;
+    --surface-muted: #F3EFE6;
+    --surface-rail: #0F3D3E;
+    --surface-rail-active: #16595A;
+    --accent-primary: #0F5C5E;
+    --accent-primary-hover: #0B4648;
+    --ink-primary: #1A2228;
+    --ink-secondary: #48575B;
+    --border-hairline: #E4E0D5;
+    --border-strong: #CCC6B6;
+}
+
+@layer base {
+    html {
+        font-size: 16px;
+        scroll-behavior: smooth;
+    }
+
+    body {
+        font-family: var(--font-sans);
+        background-color: var(--surface-canvas);
+        color: var(--ink-primary);
+        caret-color: var(--accent-primary);
+        -webkit-font-smoothing: antialiased;
+    }
+
+    ::selection {
+        background-color: #0F5C5E;
+        color: #FAF8F3;
+    }
+
+    a, button, input, select, textarea {
+        transition: color 150ms ease, background-color 150ms ease, border-color 150ms ease, box-shadow 150ms ease;
+    }
+
+    a {
+        text-underline-offset: 3px;
+    }
+
+    :focus-visible {
+        outline: 2px solid var(--accent-primary);
+        outline-offset: 2px;
+    }
+
+    *::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+    }
+
+    *::-webkit-scrollbar-track {
+        background: #F1EDE3;
+    }
+
+    *::-webkit-scrollbar-thumb {
+        background: #C4BEAE;
+        border-radius: 4px;
+    }
+
+    *::-webkit-scrollbar-thumb:hover {
+        background: #9E9785;
+    }
+}
+
+.tabular-nums {
+    font-variant-numeric: tabular-nums;
+}
+
+.clinical-panel {
+    background-color: var(--surface-card);
+    border: 1px solid var(--border-hairline);
+    border-radius: 8px;
+}
+
+.clinical-input {
+    width: 100%;
+    border: 1px solid var(--border-strong);
+    border-radius: 6px;
+    background-color: #FFFFFF;
+    color: var(--ink-primary);
+    padding: 0.55rem 0.75rem;
+    font-size: 0.9375rem;
+    line-height: 1.4;
+}
+
+.clinical-input::placeholder {
+    color: #5C6B70;
+    opacity: 1;
+}
+
+.clinical-input:hover:not(:disabled) {
+    border-color: #8F8977;
+}
+
+.clinical-input:focus {
+    outline: none;
+    border-color: var(--accent-primary);
+    box-shadow: 0 0 0 3px rgba(15, 92, 94, 0.14);
+}
+
+.clinical-input:disabled {
+    background-color: #EFECE3;
+    color: #64748B;
+    cursor: not-allowed;
+}
+
+.btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    background-color: var(--accent-primary);
+    color: #FFFFFF;
+    border: 1px solid var(--accent-primary);
+    border-radius: 6px;
+    padding: 0.55rem 1rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-primary:hover:not(:disabled) {
+    background-color: var(--accent-primary-hover);
+    border-color: var(--accent-primary-hover);
+}
+
+.btn-primary:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+.btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
+    background-color: #FFFFFF;
+    color: var(--ink-primary);
+    border: 1px solid var(--border-strong);
+    border-radius: 6px;
+    padding: 0.5rem 0.9rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-secondary:hover:not(:disabled) {
+    background-color: var(--surface-muted);
+    border-color: #9C9584;
+}
+
+.btn-danger-ghost {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.35rem;
+    background-color: #FFFFFF;
+    color: #991B1B;
+    border: 1px solid #FECACA;
+    border-radius: 6px;
+    padding: 0.38rem 0.65rem;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-danger-ghost:hover:not(:disabled) {
+    background-color: #FEE2E2;
+    border-color: #F87171;
+}
+
+.code-badge {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.18rem 0.5rem;
+    border-radius: 4px;
+    background-color: #EAF0EF;
+    color: #0F3D3E;
+    border: 1px solid #D1DFDD;
+    display: inline-block;
+    white-space: nowrap;
+}
+
+.cf-calibration-track {
+    position: relative;
+    height: 12px;
+    background-color: #ECE8DD;
+    border-radius: 9999px;
+    overflow: hidden;
+    border: 1px solid #DDD8C9;
+}
+
+.cf-calibration-tick {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 1px;
+    background-color: rgba(26, 34, 40, 0.28);
+    z-index: 2;
+    pointer-events: none;
+}
+
+.cf-calibration-fill {
+    height: 100%;
+    border-radius: 9999px;
+    transition: width 220ms cubic-bezier(0.16, 1, 0.3, 1), background-color 220ms ease;
+}
+
+/* Segmented certainty radio controls */
+.scale-pill input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+}
+
+.scale-pill label {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 62px;
+    padding: 0.36rem 0.5rem;
+    border: 1px solid var(--border-strong);
+    border-radius: 6px;
+    background-color: #FAF8F3;
+    color: var(--ink-primary);
+    font-size: 0.75rem;
+    line-height: 1.2;
+    cursor: pointer;
+    user-select: none;
+}
+
+.scale-pill label:hover {
+    background-color: #EEEAE0;
+    border-color: #8F8977;
+}
+
+.scale-pill input[type="radio"]:focus-visible + label {
+    outline: 2px solid var(--accent-primary);
+    outline-offset: 2px;
+}
+
+.scale-pill input[type="radio"]:checked + label {
+    background-color: #0F5C5E;
+    border-color: #0F5C5E;
+    color: #FFFFFF;
+}
+
+.scale-pill input[type="radio"]:checked + label .scale-num {
+    color: #D7ECEA;
+}
+
+@media print {
+    aside, .no-print {
+        display: none !important;
+    }
+
+    body {
+        background: #FFFFFF !important;
+    }
+
+    main {
+        padding: 0 !important;
+    }
+
+    .clinical-panel {
+        border-color: #CBD5E1 !important;
+        break-inside: avoid;
+    }
+}

@@ -1,0 +1,597 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-14T05:08:00Z",
+  "title": "Design System: ErgoPakar WFH",
+  "extensions": {
+    "colorMeta": {
+      "clinical-teal": {
+        "role": "primary",
+        "displayName": "Clinical Teal",
+        "canonical": "#0F5C5E",
+        "tonalRamp": [
+          "oklch(16% 0.028 194)",
+          "oklch(24% 0.045 194)",
+          "oklch(33% 0.062 194)",
+          "oklch(42% 0.075 194)",
+          "oklch(55% 0.072 194)",
+          "oklch(70% 0.055 194)",
+          "oklch(84% 0.032 194)",
+          "oklch(95% 0.012 194)"
+        ]
+      },
+      "clinical-teal-deep": {
+        "role": "primary",
+        "displayName": "Deep Clinical Teal",
+        "canonical": "#0B4648",
+        "tonalRamp": [
+          "oklch(15% 0.026 194)",
+          "oklch(23% 0.042 194)",
+          "oklch(35% 0.060 194)",
+          "oklch(45% 0.064 194)",
+          "oklch(58% 0.058 194)",
+          "oklch(72% 0.044 194)",
+          "oklch(85% 0.026 194)",
+          "oklch(95% 0.010 194)"
+        ]
+      },
+      "surgical-teal": {
+        "role": "primary",
+        "displayName": "Deep Surgical Teal",
+        "canonical": "#0F3D3E",
+        "tonalRamp": [
+          "oklch(15% 0.024 193)",
+          "oklch(22% 0.038 193)",
+          "oklch(32% 0.052 193)",
+          "oklch(44% 0.056 193)",
+          "oklch(57% 0.050 193)",
+          "oklch(71% 0.038 193)",
+          "oklch(84% 0.022 193)",
+          "oklch(95% 0.009 193)"
+        ]
+      },
+      "active-rail-teal": {
+        "role": "primary",
+        "displayName": "Active Rail Teal",
+        "canonical": "#16595A",
+        "tonalRamp": [
+          "oklch(16% 0.026 193)",
+          "oklch(25% 0.044 193)",
+          "oklch(34% 0.058 193)",
+          "oklch(41% 0.065 193)",
+          "oklch(56% 0.062 193)",
+          "oklch(70% 0.046 193)",
+          "oklch(84% 0.026 193)",
+          "oklch(95% 0.010 193)"
+        ]
+      },
+      "code-badge-tint": {
+        "role": "primary",
+        "displayName": "Code Badge Tint",
+        "canonical": "#EAF0EF",
+        "tonalRamp": [
+          "oklch(16% 0.008 185)",
+          "oklch(28% 0.012 185)",
+          "oklch(42% 0.014 185)",
+          "oklch(56% 0.014 185)",
+          "oklch(70% 0.012 185)",
+          "oklch(82% 0.010 185)",
+          "oklch(90% 0.008 185)",
+          "oklch(95% 0.006 185)"
+        ]
+      },
+      "code-badge-border": {
+        "role": "primary",
+        "displayName": "Code Badge Border",
+        "canonical": "#D1DFDD",
+        "tonalRamp": [
+          "oklch(16% 0.010 185)",
+          "oklch(28% 0.014 185)",
+          "oklch(42% 0.016 185)",
+          "oklch(56% 0.016 185)",
+          "oklch(70% 0.014 185)",
+          "oklch(81% 0.012 185)",
+          "oklch(89% 0.010 185)",
+          "oklch(95% 0.006 185)"
+        ]
+      },
+      "risk-low": {
+        "role": "secondary",
+        "displayName": "Clinical Emerald",
+        "canonical": "#15803D",
+        "tonalRamp": [
+          "oklch(18% 0.045 150)",
+          "oklch(28% 0.078 150)",
+          "oklch(40% 0.115 150)",
+          "oklch(52% 0.140 150)",
+          "oklch(64% 0.132 150)",
+          "oklch(76% 0.102 150)",
+          "oklch(87% 0.062 150)",
+          "oklch(95% 0.024 150)"
+        ]
+      },
+      "risk-low-tint": {
+        "role": "secondary",
+        "displayName": "Low-Risk Tint",
+        "canonical": "#ECFDF5",
+        "tonalRamp": [
+          "oklch(18% 0.025 155)",
+          "oklch(30% 0.042 155)",
+          "oklch(44% 0.055 155)",
+          "oklch(58% 0.052 155)",
+          "oklch(72% 0.045 155)",
+          "oklch(84% 0.032 155)",
+          "oklch(92% 0.022 155)",
+          "oklch(97% 0.014 155)"
+        ]
+      },
+      "risk-moderate": {
+        "role": "secondary",
+        "displayName": "Clinical Amber",
+        "canonical": "#B45309",
+        "tonalRamp": [
+          "oklch(18% 0.045 55)",
+          "oklch(30% 0.085 55)",
+          "oklch(42% 0.120 55)",
+          "oklch(55% 0.145 55)",
+          "oklch(67% 0.140 55)",
+          "oklch(78% 0.110 55)",
+          "oklch(88% 0.070 55)",
+          "oklch(95% 0.030 55)"
+        ]
+      },
+      "risk-moderate-tint": {
+        "role": "secondary",
+        "displayName": "Moderate-Risk Tint",
+        "canonical": "#FEF3C7",
+        "tonalRamp": [
+          "oklch(18% 0.030 85)",
+          "oklch(32% 0.055 85)",
+          "oklch(46% 0.075 85)",
+          "oklch(60% 0.082 85)",
+          "oklch(74% 0.078 85)",
+          "oklch(85% 0.068 85)",
+          "oklch(92% 0.058 85)",
+          "oklch(96% 0.040 85)"
+        ]
+      },
+      "risk-high": {
+        "role": "secondary",
+        "displayName": "Terracotta Warning",
+        "canonical": "#C2410C",
+        "tonalRamp": [
+          "oklch(18% 0.055 40)",
+          "oklch(30% 0.100 40)",
+          "oklch(43% 0.140 40)",
+          "oklch(56% 0.170 40)",
+          "oklch(67% 0.155 40)",
+          "oklch(78% 0.120 40)",
+          "oklch(88% 0.075 40)",
+          "oklch(95% 0.032 40)"
+        ]
+      },
+      "risk-high-tint": {
+        "role": "secondary",
+        "displayName": "High-Risk Tint",
+        "canonical": "#FFEDD5",
+        "tonalRamp": [
+          "oklch(18% 0.030 55)",
+          "oklch(32% 0.055 55)",
+          "oklch(46% 0.072 55)",
+          "oklch(60% 0.076 55)",
+          "oklch(74% 0.070 55)",
+          "oklch(85% 0.058 55)",
+          "oklch(92% 0.046 55)",
+          "oklch(96% 0.028 55)"
+        ]
+      },
+      "risk-critical": {
+        "role": "secondary",
+        "displayName": "Nerve Crimson",
+        "canonical": "#B91C1C",
+        "tonalRamp": [
+          "oklch(18% 0.060 27)",
+          "oklch(29% 0.105 27)",
+          "oklch(40% 0.150 27)",
+          "oklch(52% 0.190 27)",
+          "oklch(64% 0.172 27)",
+          "oklch(76% 0.125 27)",
+          "oklch(87% 0.072 27)",
+          "oklch(95% 0.028 27)"
+        ]
+      },
+      "risk-critical-tint": {
+        "role": "secondary",
+        "displayName": "Critical-Risk Tint",
+        "canonical": "#FEE2E2",
+        "tonalRamp": [
+          "oklch(18% 0.032 25)",
+          "oklch(32% 0.052 25)",
+          "oklch(46% 0.068 25)",
+          "oklch(60% 0.070 25)",
+          "oklch(74% 0.064 25)",
+          "oklch(85% 0.052 25)",
+          "oklch(92% 0.038 25)",
+          "oklch(96% 0.022 25)"
+        ]
+      },
+      "risk-critical-ink": {
+        "role": "secondary",
+        "displayName": "Critical Crimson Ink",
+        "canonical": "#991B1B",
+        "tonalRamp": [
+          "oklch(18% 0.055 27)",
+          "oklch(28% 0.095 27)",
+          "oklch(38% 0.135 27)",
+          "oklch(46% 0.165 27)",
+          "oklch(60% 0.155 27)",
+          "oklch(74% 0.115 27)",
+          "oklch(86% 0.068 27)",
+          "oklch(95% 0.026 27)"
+        ]
+      },
+      "warm-bone": {
+        "role": "neutral",
+        "displayName": "Warm Bone",
+        "canonical": "#FAF8F3",
+        "tonalRamp": [
+          "oklch(16% 0.005 88)",
+          "oklch(28% 0.007 88)",
+          "oklch(42% 0.009 88)",
+          "oklch(56% 0.010 88)",
+          "oklch(70% 0.010 88)",
+          "oklch(82% 0.009 88)",
+          "oklch(91% 0.008 88)",
+          "oklch(98% 0.008 88)"
+        ]
+      },
+      "clinical-white": {
+        "role": "neutral",
+        "displayName": "Clinical White",
+        "canonical": "#FFFFFF",
+        "tonalRamp": [
+          "oklch(15% 0.000 0)",
+          "oklch(28% 0.000 0)",
+          "oklch(42% 0.000 0)",
+          "oklch(56% 0.000 0)",
+          "oklch(70% 0.000 0)",
+          "oklch(83% 0.000 0)",
+          "oklch(92% 0.000 0)",
+          "oklch(99% 0.000 0)"
+        ]
+      },
+      "warm-alabaster": {
+        "role": "neutral",
+        "displayName": "Warm Alabaster",
+        "canonical": "#F3EFE6",
+        "tonalRamp": [
+          "oklch(16% 0.007 85)",
+          "oklch(28% 0.010 85)",
+          "oklch(42% 0.012 85)",
+          "oklch(56% 0.013 85)",
+          "oklch(70% 0.013 85)",
+          "oklch(82% 0.013 85)",
+          "oklch(90% 0.013 85)",
+          "oklch(95% 0.013 85)"
+        ]
+      },
+      "calibration-track": {
+        "role": "neutral",
+        "displayName": "Calibration Track",
+        "canonical": "#ECE8DD",
+        "tonalRamp": [
+          "oklch(16% 0.008 85)",
+          "oklch(28% 0.011 85)",
+          "oklch(42% 0.013 85)",
+          "oklch(56% 0.014 85)",
+          "oklch(70% 0.014 85)",
+          "oklch(82% 0.014 85)",
+          "oklch(90% 0.014 85)",
+          "oklch(95% 0.010 85)"
+        ]
+      },
+      "hairline-stone": {
+        "role": "neutral",
+        "displayName": "Hairline Stone",
+        "canonical": "#E4E0D5",
+        "tonalRamp": [
+          "oklch(16% 0.008 85)",
+          "oklch(28% 0.012 85)",
+          "oklch(42% 0.014 85)",
+          "oklch(56% 0.016 85)",
+          "oklch(70% 0.016 85)",
+          "oklch(81% 0.016 85)",
+          "oklch(90% 0.016 85)",
+          "oklch(95% 0.010 85)"
+        ]
+      },
+      "parchment-strong": {
+        "role": "neutral",
+        "displayName": "Strong Parchment Border",
+        "canonical": "#CCC6B6",
+        "tonalRamp": [
+          "oklch(16% 0.010 84)",
+          "oklch(28% 0.015 84)",
+          "oklch(42% 0.018 84)",
+          "oklch(56% 0.020 84)",
+          "oklch(70% 0.022 84)",
+          "oklch(82% 0.022 84)",
+          "oklch(90% 0.016 84)",
+          "oklch(95% 0.010 84)"
+        ]
+      },
+      "row-divider": {
+        "role": "neutral",
+        "displayName": "Subtle Row Divider",
+        "canonical": "#EFECE3",
+        "tonalRamp": [
+          "oklch(16% 0.006 86)",
+          "oklch(28% 0.009 86)",
+          "oklch(42% 0.011 86)",
+          "oklch(56% 0.012 86)",
+          "oklch(70% 0.012 86)",
+          "oklch(82% 0.012 86)",
+          "oklch(90% 0.012 86)",
+          "oklch(94% 0.012 86)"
+        ]
+      },
+      "charcoal-ink": {
+        "role": "neutral",
+        "displayName": "Charcoal Slate Ink",
+        "canonical": "#1A2228",
+        "tonalRamp": [
+          "oklch(16% 0.014 240)",
+          "oklch(24% 0.018 240)",
+          "oklch(36% 0.018 240)",
+          "oklch(50% 0.016 240)",
+          "oklch(64% 0.014 240)",
+          "oklch(77% 0.010 240)",
+          "oklch(88% 0.006 240)",
+          "oklch(95% 0.004 240)"
+        ]
+      },
+      "slate-teal-ink": {
+        "role": "neutral",
+        "displayName": "Muted Slate-Teal Ink",
+        "canonical": "#48575B",
+        "tonalRamp": [
+          "oklch(16% 0.012 206)",
+          "oklch(28% 0.018 206)",
+          "oklch(44% 0.022 206)",
+          "oklch(56% 0.020 206)",
+          "oklch(68% 0.016 206)",
+          "oklch(79% 0.012 206)",
+          "oklch(89% 0.008 206)",
+          "oklch(95% 0.005 206)"
+        ]
+      },
+      "rail-ink-light": {
+        "role": "neutral",
+        "displayName": "Rail Light Ink",
+        "canonical": "#E6F0EF",
+        "tonalRamp": [
+          "oklch(16% 0.010 186)",
+          "oklch(28% 0.014 186)",
+          "oklch(42% 0.016 186)",
+          "oklch(56% 0.016 186)",
+          "oklch(70% 0.014 186)",
+          "oklch(82% 0.012 186)",
+          "oklch(90% 0.010 186)",
+          "oklch(95% 0.008 186)"
+        ]
+      },
+      "rail-ink-muted": {
+        "role": "neutral",
+        "displayName": "Rail Muted Ink",
+        "canonical": "#90B7B4",
+        "tonalRamp": [
+          "oklch(16% 0.018 184)",
+          "oklch(28% 0.028 184)",
+          "oklch(42% 0.036 184)",
+          "oklch(56% 0.040 184)",
+          "oklch(73% 0.040 184)",
+          "oklch(82% 0.030 184)",
+          "oklch(90% 0.018 184)",
+          "oklch(95% 0.009 184)"
+        ]
+      },
+      "neutral-unindicated": {
+        "role": "neutral",
+        "displayName": "Neutral Unindicated Slate",
+        "canonical": "#64748B",
+        "tonalRamp": [
+          "oklch(18% 0.018 255)",
+          "oklch(30% 0.026 255)",
+          "oklch(43% 0.034 255)",
+          "oklch(55% 0.040 255)",
+          "oklch(67% 0.034 255)",
+          "oklch(79% 0.024 255)",
+          "oklch(89% 0.014 255)",
+          "oklch(95% 0.007 255)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display Numeric",
+        "purpose": "Dominant certainty percentage figure in the consultation report verdict box."
+      },
+      "headline": {
+        "displayName": "Page Headline",
+        "purpose": "Page-level primary headings."
+      },
+      "title": {
+        "displayName": "Section Title",
+        "purpose": "Numbered panel headings, live gauge readouts, inline summary strip metrics, and rule-weight previews."
+      },
+      "body": {
+        "displayName": "Clinical Body",
+        "purpose": "Readable page descriptions, symptom statements, form inputs, buttons, and table rows."
+      },
+      "label": {
+        "displayName": "Metadata & Control Label",
+        "purpose": "Field labels, workflow progression links, uppercase table column headers, sidebar group headers, and badges."
+      },
+      "mono": {
+        "displayName": "Catalog & CF Monospace",
+        "purpose": "P/G/R/K catalog codes, resting rule chips, scale weights, aligned axis ticks, and tabular CF step columns."
+      }
+    },
+    "shadows": [
+      {
+        "name": "input-focus-ring",
+        "value": "0 0 0 3px rgba(15, 92, 94, 0.14)",
+        "purpose": "Soft Clinical Teal ring applied exclusively on active text and select inputs."
+      },
+      {
+        "name": "modal-dialog",
+        "value": "0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1)",
+        "purpose": "Elevated modal shadow reserved strictly for the native delete confirmation dialog."
+      }
+    ],
+    "motion": [
+      {
+        "name": "interactive-transition",
+        "value": "150ms ease",
+        "purpose": "Color, background-color, border-color, and box-shadow state transitions on links, buttons, and form controls."
+      },
+      {
+        "name": "calibration-bar-sweep",
+        "value": "220ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Horizontal width expansion and semantic risk color shift on CF calibration tracks."
+      },
+      {
+        "name": "smooth-scroll",
+        "value": "smooth",
+        "purpose": "Document-level smooth scrolling for validation focus recovery and anchor navigation."
+      }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "md", "value": "768px" },
+      { "name": "lg", "value": "1024px" },
+      { "name": "xl", "value": "1280px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Action Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Primary clinical submission and creation button anchored in Clinical Teal.",
+      "html": "<button type=\"button\" class=\"ds-btn-primary\"><svg class=\"ds-btn-icon\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z\"/></svg>Simpan &amp; Hitung Diagnosa</button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; background-color: var(--accent-primary, #0F5C5E); color: #FFFFFF; border: 1px solid var(--accent-primary, #0F5C5E); border-radius: 6px; padding: 0.55rem 1rem; font-family: 'Public Sans', ui-sans-serif, sans-serif; font-size: 0.875rem; font-weight: 600; line-height: 1.4; cursor: pointer; transition: color 150ms ease, background-color 150ms ease, border-color 150ms ease; } .ds-btn-primary:hover:not(:disabled) { background-color: var(--accent-primary-hover, #0B4648); border-color: var(--accent-primary-hover, #0B4648); } .ds-btn-primary:focus-visible { outline: 2px solid var(--accent-primary, #0F5C5E); outline-offset: 2px; } .ds-btn-primary:disabled { opacity: 0.55; cursor: not-allowed; } .ds-btn-icon { width: 16px; height: 16px; flex-shrink: 0; }"
+    },
+    {
+      "name": "Secondary Action Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Neutral paper-bordered action for presets, reset, table row edit links, and modal cancellation.",
+      "html": "<button type=\"button\" class=\"ds-btn-secondary\">Simulasi Kasus 1 (CTS)</button>",
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; justify-content: center; gap: 0.45rem; background-color: var(--surface-card, #FFFFFF); color: var(--ink-primary, #1A2228); border: 1px solid var(--border-strong, #CCC6B6); border-radius: 6px; padding: 0.5rem 0.9rem; font-family: 'Public Sans', ui-sans-serif, sans-serif; font-size: 0.875rem; font-weight: 600; line-height: 1.4; cursor: pointer; transition: color 150ms ease, background-color 150ms ease, border-color 150ms ease; } .ds-btn-secondary:hover:not(:disabled) { background-color: var(--surface-muted, #F3EFE6); border-color: #9C9584; } .ds-btn-secondary:focus-visible { outline: 2px solid var(--accent-primary, #0F5C5E); outline-offset: 2px; }"
+    },
+    {
+      "name": "Danger Ghost Button",
+      "kind": "button",
+      "refersTo": "button-danger-ghost",
+      "description": "Restrained crimson-bordered trigger used in master tables and consultation reports before delete confirmation.",
+      "html": "<button type=\"button\" class=\"ds-btn-danger-ghost\">Hapus</button>",
+      "css": ".ds-btn-danger-ghost { display: inline-flex; align-items: center; justify-content: center; gap: 0.35rem; background-color: var(--surface-card, #FFFFFF); color: #991B1B; border: 1px solid #FECACA; border-radius: 6px; padding: 0.38rem 0.65rem; font-family: 'Public Sans', ui-sans-serif, sans-serif; font-size: 0.8125rem; font-weight: 600; line-height: 1.4; cursor: pointer; transition: background-color 150ms ease, border-color 150ms ease; } .ds-btn-danger-ghost:hover:not(:disabled) { background-color: #FEE2E2; border-color: #F87171; } .ds-btn-danger-ghost:focus-visible { outline: 2px solid var(--accent-primary, #0F5C5E); outline-offset: 2px; }"
+    },
+    {
+      "name": "Clinical Text Input",
+      "kind": "input",
+      "refersTo": "input-clinical",
+      "description": "Full-width parchment-bordered form input with a soft Clinical Teal focus halo.",
+      "html": "<div class=\"ds-field\"><label class=\"ds-field-label\" for=\"ds-worker-name\">Nama Pekerja <span class=\"ds-required\">*</span></label><input id=\"ds-worker-name\" type=\"text\" class=\"ds-input\" placeholder=\"Contoh: Budi Santoso\" /></div>",
+      "css": ".ds-field { display: flex; flex-direction: column; gap: 4px; width: 100%; font-family: 'Public Sans', ui-sans-serif, sans-serif; } .ds-field-label { font-size: 0.75rem; font-weight: 600; color: var(--ink-primary, #1A2228); } .ds-required { color: #B91C1C; } .ds-input { width: 100%; border: 1px solid var(--border-strong, #CCC6B6); border-radius: 6px; background-color: var(--surface-card, #FFFFFF); color: var(--ink-primary, #1A2228); padding: 0.55rem 0.75rem; font-size: 0.9375rem; line-height: 1.4; transition: border-color 150ms ease, box-shadow 150ms ease; } .ds-input::placeholder { color: #5C6B70; opacity: 1; } .ds-input:hover:not(:disabled) { border-color: #8F8977; } .ds-input:focus { outline: none; border-color: var(--accent-primary, #0F5C5E); box-shadow: 0 0 0 3px rgba(15, 92, 94, 0.14); } .ds-input:disabled { background-color: #EFECE3; color: #64748B; cursor: not-allowed; }"
+    },
+    {
+      "name": "Segmented Certainty Scale Pill",
+      "kind": "custom",
+      "refersTo": "pill-scale",
+      "description": "Six-tier Certainty Factor radio pill displaying the Indonesian label above its tabular monospace weight.",
+      "html": "<div class=\"ds-scale-group\" role=\"radiogroup\" aria-label=\"Tingkat keyakinan G01\"><div class=\"ds-scale-pill\"><input type=\"radio\" id=\"ds-s0\" name=\"ds-g01\" value=\"0.00\"><label for=\"ds-s0\"><span class=\"ds-scale-title\">Tidak</span><span class=\"ds-scale-num\">0.0</span></label></div><div class=\"ds-scale-pill\"><input type=\"radio\" id=\"ds-s2\" name=\"ds-g01\" value=\"0.20\"><label for=\"ds-s2\"><span class=\"ds-scale-title\">Ragu</span><span class=\"ds-scale-num\">0.2</span></label></div><div class=\"ds-scale-pill\"><input type=\"radio\" id=\"ds-s8\" name=\"ds-g01\" value=\"0.80\" checked><label for=\"ds-s8\"><span class=\"ds-scale-title\">Yakin</span><span class=\"ds-scale-num\">0.8</span></label></div></div>",
+      "css": ".ds-scale-group { display: flex; flex-wrap: wrap; gap: 6px; font-family: 'Public Sans', ui-sans-serif, sans-serif; } .ds-scale-pill { position: relative; } .ds-scale-pill input[type=\"radio\"] { position: absolute; opacity: 0; width: 1px; height: 1px; } .ds-scale-pill label { display: inline-flex; flex-direction: column; align-items: center; justify-content: center; min-width: 62px; padding: 0.36rem 0.5rem; border: 1px solid var(--border-strong, #CCC6B6); border-radius: 6px; background-color: var(--surface-canvas, #FAF8F3); color: var(--ink-primary, #1A2228); font-size: 0.75rem; line-height: 1.2; cursor: pointer; user-select: none; transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease; } .ds-scale-pill label:hover { background-color: #EEEAE0; border-color: #8F8977; } .ds-scale-pill input[type=\"radio\"]:focus-visible + label { outline: 2px solid var(--accent-primary, #0F5C5E); outline-offset: 2px; } .ds-scale-pill input[type=\"radio\"]:checked + label { background-color: var(--accent-primary, #0F5C5E); border-color: var(--accent-primary, #0F5C5E); color: #FFFFFF; } .ds-scale-title { font-weight: 600; } .ds-scale-num { font-family: 'JetBrains Mono', ui-monospace, monospace; font-variant-numeric: tabular-nums; font-size: 11px; color: var(--ink-secondary, #48575B); } .ds-scale-pill input[type=\"radio\"]:checked + label .ds-scale-num { color: #D7ECEA; }"
+    },
+    {
+      "name": "CF Calibration Axis Gauge",
+      "kind": "card",
+      "refersTo": "panel-clinical",
+      "description": "Hairline-framed diagnostic card visualizing 0.00–1.00 CF progression against aligned 40%, 70%, and 85% threshold ticks and legend.",
+      "html": "<div class=\"ds-gauge-card\"><div class=\"ds-gauge-header\"><div class=\"ds-gauge-title-wrap\"><span class=\"ds-code-badge\">P01</span><span class=\"ds-gauge-title\">Carpal Tunnel Syndrome (CTS)</span></div><div class=\"ds-gauge-score-wrap\"><span class=\"ds-gauge-pct\">98.08%</span><span class=\"ds-risk-critical\">Risiko Sangat Tinggi</span></div></div><div class=\"ds-track\" aria-hidden=\"true\"><div class=\"ds-tick\" style=\"left: 40%;\"></div><div class=\"ds-tick\" style=\"left: 70%;\"></div><div class=\"ds-tick\" style=\"left: 85%;\"></div><div class=\"ds-fill\" style=\"width: 98.08%; background-color: #B91C1C;\"></div></div><div class=\"ds-axis\"><span class=\"ds-axis-start\">0.00</span><span class=\"ds-axis-mark\" style=\"left: 40%;\">0.40</span><span class=\"ds-axis-mark\" style=\"left: 70%;\">0.70</span><span class=\"ds-axis-mark\" style=\"left: 85%;\">0.85</span><span class=\"ds-axis-end\">1.00</span></div><div class=\"ds-axis-legend\">Ambang: Sedang (0.40) · Tinggi (0.70) · Sangat Tinggi (0.85)</div></div>",
+      "css": ".ds-gauge-card { border: 1px solid var(--border-hairline, #E4E0D5); border-radius: 8px; background-color: var(--surface-canvas, #FAF8F3); padding: 16px; font-family: 'Public Sans', ui-sans-serif, sans-serif; } .ds-gauge-header { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 10px; } .ds-gauge-title-wrap { display: flex; align-items: center; gap: 8px; } .ds-gauge-title { font-size: 0.875rem; font-weight: 700; color: var(--ink-primary, #1A2228); } .ds-gauge-score-wrap { display: flex; align-items: center; gap: 8px; } .ds-gauge-pct { font-family: 'JetBrains Mono', ui-monospace, monospace; font-variant-numeric: tabular-nums; font-size: 1.125rem; font-weight: 700; color: var(--ink-primary, #1A2228); } .ds-code-badge { font-family: 'JetBrains Mono', ui-monospace, monospace; font-variant-numeric: tabular-nums; font-size: 0.75rem; font-weight: 600; padding: 0.18rem 0.5rem; border-radius: 4px; background-color: #EAF0EF; color: #0F3D3E; border: 1px solid #D1DFDD; } .ds-risk-critical { display: inline-flex; align-items: center; padding: 2px 10px; border-radius: 4px; font-size: 0.75rem; font-weight: 600; border: 1px solid #FCA5A5; background-color: #FEE2E2; color: #991B1B; } .ds-track { position: relative; height: 12px; background-color: #ECE8DD; border-radius: 9999px; overflow: hidden; border: 1px solid #DDD8C9; } .ds-tick { position: absolute; top: 0; bottom: 0; width: 1px; background-color: rgba(26, 34, 40, 0.28); z-index: 2; } .ds-fill { height: 100%; border-radius: 9999px; transition: width 220ms cubic-bezier(0.16, 1, 0.3, 1), background-color 220ms ease; } .ds-axis { position: relative; height: 20px; margin-top: 4px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-variant-numeric: tabular-nums; font-size: 11px; color: var(--ink-secondary, #48575B); } .ds-axis-start { position: absolute; left: 0; top: 0; } .ds-axis-mark { position: absolute; top: 0; transform: translateX(-50%); } .ds-axis-end { position: absolute; right: 0; top: 0; } .ds-axis-legend { margin-top: 2px; font-size: 11px; color: var(--ink-secondary, #48575B); }"
+    },
+    {
+      "name": "Catalog, Category & Risk Badges",
+      "kind": "chip",
+      "refersTo": "badge-code",
+      "description": "Inline 4px-radius semantic chip family separating index codes, resting rule pairs, clinical domains, and certainty tiers.",
+      "html": "<div class=\"ds-badge-row\"><span class=\"ds-code-badge\">G01</span><span class=\"ds-rule-chip\">R01·G01</span><span class=\"ds-cat-cts\">Gejala Fisik CTS</span><span class=\"ds-risk-low\">Risiko Rendah</span><span class=\"ds-risk-moderate\">Risiko Sedang</span><span class=\"ds-risk-high\">Risiko Tinggi</span></div>",
+      "css": ".ds-badge-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-family: 'Public Sans', ui-sans-serif, sans-serif; } .ds-code-badge { font-family: 'JetBrains Mono', ui-monospace, monospace; font-variant-numeric: tabular-nums; font-size: 0.75rem; font-weight: 600; padding: 0.18rem 0.5rem; border-radius: 4px; background-color: #EAF0EF; color: #0F3D3E; border: 1px solid #D1DFDD; white-space: nowrap; } .ds-rule-chip { display: inline-flex; align-items: center; padding: 2px 6px; border-radius: 4px; border: 1px solid #E4E0D5; background-color: #FFFFFF; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 11px; color: #48575B; white-space: nowrap; } .ds-cat-cts { display: inline-flex; align-items: center; padding: 2px 8px; border-radius: 4px; font-size: 0.75rem; font-weight: 500; border: 1px solid #C4D6D4; background-color: #EAF0EF; color: #0F3D3E; white-space: nowrap; } .ds-risk-low, .ds-risk-moderate, .ds-risk-high { display: inline-flex; align-items: center; padding: 2px 10px; border-radius: 4px; font-size: 0.75rem; font-weight: 600; border: 1px solid transparent; white-space: nowrap; } .ds-risk-low { background-color: #ECFDF5; color: #166534; border-color: #A7F3D0; } .ds-risk-moderate { background-color: #FEF3C7; color: #92400E; border-color: #FCD34D; } .ds-risk-high { background-color: #FFEDD5; color: #9A3412; border-color: #FDBA74; }"
+    },
+    {
+      "name": "Surgical Teal Navigation Rail Item",
+      "kind": "nav",
+      "refersTo": "nav-rail-item",
+      "description": "Sidebar navigation link inside the surgical-teal rail pairing a stroke icon, route label, and monospace count pill.",
+      "html": "<div class=\"ds-rail-surface\"><div class=\"ds-rail-group\">Layanan Klinis</div><a href=\"#\" class=\"ds-nav-item ds-nav-active\"><span class=\"ds-nav-left\"><svg class=\"ds-nav-icon\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4\"/></svg>Diagnosa Mandiri</span><span class=\"ds-nav-pill\">CF</span></a><a href=\"#\" class=\"ds-nav-item\"><span class=\"ds-nav-left\"><svg class=\"ds-nav-icon\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z\"/></svg>Riwayat Konsultasi</span><span class=\"ds-nav-pill\">5</span></a></div>",
+      "css": ".ds-rail-surface { width: 240px; background-color: var(--surface-rail, #0F3D3E); padding: 14px; border-radius: 8px; font-family: 'Public Sans', ui-sans-serif, sans-serif; display: flex; flex-direction: column; gap: 4px; } .ds-rail-group { padding: 0 10px 4px; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: #90B7B4; } .ds-nav-item { display: flex; align-items: center; justify-content: space-between; padding: 8px 10px; border-radius: 6px; font-size: 0.875rem; font-weight: 500; color: #D4E6E4; text-decoration: none; border: 1px solid transparent; transition: background-color 150ms ease, color 150ms ease; } .ds-nav-item:hover { background-color: #144B4C; } .ds-nav-item:focus-visible { outline: 2px solid #A8D5D2; outline-offset: 2px; } .ds-nav-active { background-color: var(--surface-rail-active, #16595A); color: #FFFFFF; border-color: #2B7678; } .ds-nav-left { display: flex; align-items: center; gap: 10px; } .ds-nav-icon { width: 16px; height: 16px; flex-shrink: 0; } .ds-nav-pill { font-family: 'JetBrains Mono', ui-monospace, monospace; font-variant-numeric: tabular-nums; font-size: 11px; padding: 2px 6px; border-radius: 4px; background-color: #0A2D2E; color: #A8D5D2; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Atlas Klinik Muskuloskeletal",
+    "overview": "ErgoPakar WFH treats musculoskeletal self-screening and expert-system administration like an interactive clinical reference atlas rather than a generic admin panel. Warm bone-paper surfaces host crisp white diagnostic panels bounded by 1px hairline stone rules, anchored by a deep surgical-teal navigation rail on the left. A numbered consultation progression strip (`1` to `3`) guides the screening workflow, while live Certainty Factor (CF) calibration bars sit alongside segmented 6-step symptom controls and sequential rule-iteration traces so users can verify how each symptom drives Carpal Tunnel Syndrome (`P01`) and Low Back Pain (`P02`) certainty scores from `0.00` to `1.00`.\n\nThe aesthetic rejects opaque black-box diagnostic cards, floating drop-shadow clutter, and sterile gray SaaS tables. Density stays calibrated for extended reading and rapid data entry: comfortable line measures (`68ch`–`75ch`), inline hairline summary bars instead of heavy multi-card KPI strips, unambiguous semantic risk tiers, and strict tabular monospace alignment across every catalog index (`P01`, `G01`–`G14`, `R01`–`R16`, `K01`–`K05`) and mathematical weight (`MB`, `MD`, `CF_pakar`, `CF_user`, `CF_combine`).",
+    "keyCharacteristics": [
+      "Warm Paper & Surgical Teal Grounding: A warm bone canvas (`#FAF8F3`) and crisp white panels (`#FFFFFF`) paired with a deep surgical-teal sidebar rail (`#0F3D3E`).",
+      "Flat Hairline Containment: Panels, nested gauges, inline summary strips, and tables separate via `1px` borders (`#E4E0D5`) and subtle tonal shifts (`#F3EFE6`) instead of drop shadows.",
+      "Calibrated Clinical Transparency: Horizontal CF gauge tracks mark explicit `40%`, `70%`, and `85%` thresholds with aligned axis labels above resting rule-index pills, live rule counters, and step-by-step CF iteration tables.",
+      "Dual-Typeface Discipline: `Public Sans` handles readable clinical prose and hierarchy while `JetBrains Mono` with tabular numerals locks codes, weights, and certainty percentages into vertical alignment."
+    ],
+    "rules": [
+      {
+        "name": "The Clinical Teal Authority Rule",
+        "body": "Clinical Teal (`#0F5C5E`) and Deep Surgical Teal (`#0F3D3E`) exclusively anchor navigation chrome, numbered workflow steps, primary submission actions, active filters, and verified CF outcomes so interactive intent reads immediately without visual noise.",
+        "section": "colors"
+      },
+      {
+        "name": "The Semantic Risk Reservation Rule",
+        "body": "Emerald (`#15803D`), Amber (`#B45309`), Terracotta (`#C2410C`), and Nerve Crimson (`#B91C1C`) are strictly reserved for calculated CF risk tiers, validation errors, and destructive confirmations—never for general decoration or layout accents.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Numeric Rule",
+        "body": "Every numeric score, percentage, duration, table index, and Certainty Factor weight uses `JetBrains Mono` combined with tabular lining numerals (`font-variant-numeric: tabular-nums`) so multi-decimal columns and live-updating gauges never jitter horizontally.",
+        "section": "typography"
+      },
+      {
+        "name": "The Asymmetric Calibration Split Rule",
+        "body": "On desktop (`>= 1280px`), diagnostic evaluation splits `8:4` between the scrollable symptom assessment panel and a sticky right-hand live CF trace panel (`24px` top offset) so rule feedback updates beside the user's current symptom row without page jumping.",
+        "section": "layout"
+      },
+      {
+        "name": "The Flat-By-Default Rule",
+        "body": "Panels, nested cards, buttons, and table surfaces carry zero `box-shadow` at rest; depth is communicated through warm bone-to-white tonal layering and `1px` hairline borders, reserving shadows strictly for active input focus rings and the destructive confirmation modal.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Concentric Radius Hierarchy Rule",
+        "body": "Structural containers use `8px` corners, interactive controls inside them use `6px` corners, inline badges use `4px` corners, and only linear CF calibration bars, numbered step badges, and status icon wells use `9999px` pill geometry.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do anchor every workspace container with `1px solid #E4E0D5` hairline borders on `#FFFFFF` cards over the `#FAF8F3` warm bone canvas.",
+      "Do render every catalog code (`P01`, `G01`–`G14`, `R01`–`R16`, `K01`–`K05`), rule weight, and CF decimal in `JetBrains Mono` with tabular numerals.",
+      "Do position `0.40`, `0.70`, and `0.85` threshold markers directly beneath their `40%`, `70%`, and `85%` calibration ticks alongside the `Ambang:` legend.",
+      "Do expose resting rule-index inventories and live or step-by-step Certainty Factor iteration proofs alongside diagnostic verdicts so every score remains auditable.",
+      "Do route destructive deletions through the accessible native confirmation dialog with explicit item identification."
+    ],
+    "donts": [
+      "Don't add ambient drop shadows to clinical panel cards, nested gauge boxes, inputs at rest, or buttons; reserve `box-shadow` solely for input focus halos and the destructive confirmation dialog.",
+      "Don't apply the four semantic risk hues (`#15803D`, `#B45309`, `#C2410C`, `#B91C1C`) to decorative chrome, navigation items, or primary submit buttons.",
+      "Don't replace the warm bone (`#FAF8F3`) and surgical-teal (`#0F3D3E`) palette with generic cool-gray SaaS backgrounds or ungrounded accent colors.",
+      "Don't render proportional sans-serif digits inside CF calculation tables, code badges, or live gauge readouts where vertical decimal alignment matters.",
+      "Don't bury expert-system outcomes behind a single percentage without disclosing active rule contributions (`MB`, `MD`, `CF_pakar`, `CF_user`, `CF_combine`)."
+    ]
+  }
+}
