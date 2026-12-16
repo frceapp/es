@@ -38,6 +38,7 @@
     "APP_FALLBACK_LOCALE": "id",
     "APP_TIMEZONE": "Asia/Jakarta",
     "DB_CONNECTION": "pgsql",
+    "DB_PORT": "5432",
     "DB_SSLMODE": "require",
     "SESSION_DRIVER": "cookie",
     "CACHE_STORE": "array",
