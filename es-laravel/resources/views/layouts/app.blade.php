@@ -4,7 +4,17 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>@yield('title', 'ErgoPakar WFH — Deteksi Dini CTS & LBP')</title>
-    @vite(['resources/css/app.css', 'resources/js/app.js'])
+    @if (app()->environment('production') && file_exists(public_path('build/manifest.json')))
+        @php
+            $manifest = json_decode(file_get_contents(public_path('build/manifest.json')), true);
+            $cssFile = $manifest['resources/css/app.css']['file'] ?? null;
+        @endphp
+        @if ($cssFile && file_exists(public_path('build/' . $cssFile)))
+            <style>{!! file_get_contents(public_path('build/' . $cssFile)) !!}</style>
+        @endif
+    @else
+        @vite(['resources/css/app.css', 'resources/js/app.js'])
+    @endif
 </head>
 <body class="min-h-screen flex flex-col lg:flex-row">
     <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 btn-primary">
